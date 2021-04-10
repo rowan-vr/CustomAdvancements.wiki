@@ -47,4 +47,4 @@ advancements:
    (advancement configuration)
 ```
 
-In this example `breaksomething` and `dosomething` are the identifiers for an advancement, you can put an unlimited amount of advancements in one tree! For information on how to configure an advancement see Advancement configrations
+In this example `breaksomething` and `dosomething` are the identifiers for an advancement, you can put an unlimited amount of advancements in one tree! For information on how to configure an advancement see [Advancement configurations](https://github.com/TippieCodes/CustomAdvancements/wiki/Configurations%3A-Advancement-configuration)
