@@ -23,7 +23,7 @@ options:
 This is a true/false value if all the advancements in this tree should be automatically activated once all requirements are met.
 
 #### rewards
-Here you can list all rewards that the user will be given once all advancements in this tree are completed (see rewards configuration).
+Here you can list all rewards that the user will be given once all advancements in this tree are completed (see [reward configurations](https://github.com/TippieCodes/CustomAdvancements/wiki/Configurations%3A-Reward-configurations)).
 
 #### display_name
 This is the name displayed in the GUIs of this tree.
