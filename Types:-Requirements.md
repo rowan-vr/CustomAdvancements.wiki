@@ -1,3 +1,7 @@
+# Index
+* [A](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Requirements#a)
+* [P](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Requirements#p)
+
 # A
 
 ## advancement
