@@ -1,4 +1,7 @@
 # Index
+* [B](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#b)
+* [C](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#c)
+* [D](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#d)
 
 # B
 
@@ -38,7 +41,6 @@
 
 `amount`: the amount of blocks that must be travelled
 
-
 ## BreedEntity
 ```yaml
     type: breedentity
@@ -50,3 +52,31 @@
 `value`: List of entity types separated with `,` that qualify for this advancement to be bred, see [EntityType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for list of entity type names. Can be `any` to accept any entity or be prefixed with `!` to not qualify those entities but qualify all others
 
 `amount`: The amount of qualified entities that must be breed
+
+# C
+
+## Chat
+```yaml
+    type: chat
+    value: Welcome
+    amount: 10
+```
+`type`: chat
+
+`value`: What must be included in the said message to be count, can be 'any' to count all messages
+
+`amount`: Amount of times a message must be sent
+
+## CraftItem
+```yaml
+    type: craftitem
+    value: COOKIE,COMPAS
+    amount: 10
+```
+`type`: CraftItem
+
+`value`: List of items separated with `,` that qualify for this advancement to be crafted, see [Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for list of item names. Can be `any` to accept any block or be prefixed with `!` to not qualify those items but qualify all others
+
+`amount`: The number of items that must be crafted
+
+`WIP`
