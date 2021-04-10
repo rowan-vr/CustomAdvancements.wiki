@@ -38,3 +38,13 @@ This is the item this tree is displayed as, you can fill in any item in the Spig
 This is the location of this tree in the trees GUI, this can be set to a value formatted as `page:index` for example `1:12` (this will put this tree on the first page on the 13th slot) or to `auto` to put it on the first free slot in the GUI.
 
 ### Advancements section
+Here you list all advancements belonging to this tree, this is how such a configuration looks like:
+```yaml
+advancements:
+  breaksomething:
+   (advancement configuration)
+  dosomething:
+   (advancement configuration)
+```
+
+In this example `breaksomething` and `dosomething` are the identifiers for an advancement, you can put an unlimited amount of advancements in one tree! For information on how to configure an advancement see Advancement configrations
