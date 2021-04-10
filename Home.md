@@ -38,6 +38,6 @@ This file, as the name already suggests, contains all the messages of the plugin
 You don't have to do anything with this directory, it stores the data for players.
 
 ### advancement-trees directory
-This directory contains all the different tree configurations, if you want to create new advancements you need to go here.
+This directory contains all the different tree configurations, if you want to create new advancements you need to create a new .yml file with as name the identifier of your advancement tree, this name may not include spaces! See [Tree configurations](https://github.com/TippieCodes/CustomAdvancements/wiki/Configurations%3A-Tree-configurations) on how to create a new advancement tree.
 
 
