@@ -17,7 +17,7 @@ As command you can use both `/ca <subcommand>` or `/customadvancements <subcomma
 |/ca gui|/ca gui|Opens the CustomAdvancements gui, alias is /advancements|customadvancements.gui|
 |/ca set|/ca set <active\|progress\|completed> \<tree\> \<advancement\> \<value\> [player]|Sets an attribute of an advancement for a player, progression, if the quest is active or completed|customadvancements.command.set|
 
-###Permissions
+### Permissions
 |Permission|Description|Default|
 |--|--|--|
 |customadvancements.command.help|Allows a player to do the /ca help command|everyone|
