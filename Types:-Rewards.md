@@ -1,4 +1,4 @@
-#Index
+# Index
 * [C](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Rewards#c)
 * [M](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Rewards#m)
 
