@@ -19,6 +19,7 @@ As command you can use both `/ca <subcommand>` or `/customadvancements <subcomma
 
 ###Permissions
 |Permission|Description|Default|
+|--|--|--|
 |customadvancements.command.help|Allows a player to do the /ca help command|everyone|
 |customadvancements.command.activate|Allows a player to do the /ca activate command|everyone|
 |customadvancements.command.reload|Allows a player to reload the plugin|OP|
