@@ -8,7 +8,7 @@ advancements:
         value: example.welcome
       bevip:
         type: permission
-        value: customadvancements.tree.example
+        value: rank.vip.permission
         display_item: EMERALD_BLOCK
         display_name: VIP rank
         message: Have the VIP rank bought in the store
