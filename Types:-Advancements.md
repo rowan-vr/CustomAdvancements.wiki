@@ -10,6 +10,7 @@
 * [P](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#p)
 * [R](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#r)
 * [S](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#s)
+* [X](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#x)
 
 # B
 
@@ -271,4 +272,28 @@
 `amount`: The amount the statistic should be increased with
 
 # X
+
+## XPChange
+```yaml
+    type: xpchange
+    value: 'spend'
+    amount: 1000
+```
+`type`: XPChange
+
+`value`: Either `gain` to count the XP gained, `spend` to count the XP lost, or `reach` to reach a specific amount.
+
+`amount`: The amount of XP gained, spend, or reached
+
+## XPLevelChange
+```yaml
+    type: xplevelchange
+    value: 'spend'
+    amount: 1000
+```
+`type`: XPLevelChange
+
+`value`: Either `gain` to count the XP levels gained, `spend` to count the XP levels lost, or `reach` to reach a specific amount.
+
+`amount`: The amount of XP levels gained, spend, or reached
 
