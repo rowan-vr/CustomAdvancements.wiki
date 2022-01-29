@@ -18,6 +18,8 @@ options:
   description: '&eAn tree filled with examples.'
   item: OAK_SAPLING
   gui_location: auto
+  minecraft-gui-display: true
+  minecraft-gui-background: "block/gold_block"
 ```
 #### auto_active
 This is a true/false value if all the advancements in this tree should be automatically activated once all requirements are met.
@@ -36,6 +38,12 @@ This is the item this tree is displayed as, you can fill in any item in the Spig
 
 #### gui_location
 This is the location of this tree in the trees GUI, this can be set to a value formatted as `page:index` for example `1:12` (this will put this tree on the first page on the 13th slot) or to `auto` to put it on the first free slot in the GUI.
+
+#### minecraft-gui-display _(Since v1.0)_
+This is a boolean to indicate whether to show this advancement tree in the Minecraft advancement GUI.
+
+#### minecraft-gui-background _(Since v1.0)_
+This is a string to set the background of the Minecraft advancement GUI, this is only used when minecraft-gui-display is true. This must be a texture reference to a existing texture (e.g. a block), valid values for this could be "block/dirt", "block/diamond_block" etc.
 
 ### Advancements section
 Here you list all advancements belonging to this tree, this is how such a configuration looks like:
