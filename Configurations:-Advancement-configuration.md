@@ -28,6 +28,9 @@ A configuration for an advancement consists of multiple sections and values, the
       gui_location: '1:0'
       guiLocation: auto
       unit: blocks broken
+      minecraft-gui-frame: "CHALLENGE"
+      minecraft-toast: true
+      minecraft-chat-announce: true
 ```
 
 ### Type
@@ -55,10 +58,25 @@ The display name of this advancement in the GUIs and commands.
 The item this advancement should be displayed as, must be a value of the Spigot Materials enum, for all values see this [link](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 
 #### description
-The description of this advancement, will be shown in GUIs
+The description of this advancement, this will be shown in GUIs
 
 #### gui_location
 This is the location of this advancement in the advancements GUI, this can be set to a value formatted as `page:index` for example `1:12` (this will put this advancement on the first page on the 13th slot) or to auto to put it on the first free slot in the GUI.
 
 #### unit
 The 'unit' of this advancement. For example, `blocks broken` or for a break sand blocks advancement `sand blocks broken`. Will be shown near the progress in the GUI. Example: `5/100 blocks broken`
+
+#### minecraft-gui-frame _(Since v1.0)_
+This is the frame shown in the Minecraft advancement GUI, this can be one of the three following types: `TASK`, `GOAL` or `CHALLENGE`
+
+`TASK`:![](https://media.discordapp.net/attachments/545558263408885770/937068597744926760/unknown.png) `GOAL`:![](https://media.discordapp.net/attachments/545558263408885770/937068748156846151/unknown.png) `CHALLENGE`:![](https://media.discordapp.net/attachments/545558263408885770/937068963500793967/unknown.png)
+
+#### minecraft-toast _(Since v1.0)_
+This is a boolean to indicate whether to show a toast for this advancement, an example for such a toast is:
+
+![](https://media.discordapp.net/attachments/545558263408885770/937069724628574278/54y53.gif)
+
+#### minecraft-chat-announce _(Since v1.0)_
+This is a boolean to indicate whether to announce it in chat if this advancement is completed, this can be overwritten with the `announceAdvancements` gamerule. An example of such a announcement is:
+
+![](https://media.discordapp.net/attachments/545558263408885770/937070238435016795/unknown.png?width=960&height=32)
