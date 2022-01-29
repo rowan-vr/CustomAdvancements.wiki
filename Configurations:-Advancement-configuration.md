@@ -74,7 +74,7 @@ This is the frame shown in the Minecraft advancement GUI, this can be one of the
 #### minecraft-toast _(Since v1.0)_
 This is a boolean to indicate whether to show a toast for this advancement, an example for such a toast is:
 
-![](https://media.discordapp.net/attachments/545558263408885770/937069724628574278/54y53.gif)
+![](https://media.discordapp.net/attachments/545558263408885770/937082013247238185/342f.gif)
 
 #### minecraft-chat-announce _(Since v1.0)_
 This is a boolean to indicate whether to announce it in chat if this advancement is completed, this can be overwritten with the `announceAdvancements` gamerule. An example of such a announcement is:
