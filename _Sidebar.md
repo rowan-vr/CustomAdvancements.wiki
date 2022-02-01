@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [Placeholders](./Placeholders)
   * Configurations
     * [Advancement configuration](./Configurations%3A-Advancement-configuration)
     * [Requirements configuration](./Configurations%3A-Requirements-configuration)
