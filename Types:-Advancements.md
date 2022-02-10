@@ -10,6 +10,7 @@
 * [P](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#p)
 * [R](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#r)
 * [S](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#s)
+* [T](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#t)
 * [X](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#x)
 
 # B
@@ -60,8 +61,19 @@
 
 `value`: List of entity types separated with `,` that qualify for this advancement to be bred, see [EntityType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for list of entity type names. Can be `any` to accept any entity or be prefixed with `!` to not qualify those entities but qualify all others
 
-`amount`: The amount of qualified entities that must be breed
+`amount`: The amount of qualified entities that must be bred
 
+## Brew
+```yaml
+    type: brew
+    value: NIGHT_VISION
+    amount: 1
+```
+`type`: Brew Potion
+
+`value`: List of PotionEffect types that should be the result of this brewing operation, see [PotionEffectTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) for list of effect types. Can be `any` to accept any statistic or be prefixed with `!` to not qualify those effect types but qualify all others
+
+`amount`: The amount of things to be smelt to get these resulting items.
 # C
 
 ## Chat
@@ -154,6 +166,18 @@
 
 `amount`: The number of times the player must execute this command
 
+## Enchant
+```yaml
+    type: enchant
+    value: KNOCKBACK-1,DURABILITY-2
+    amount: 2
+```
+`type`: Enchant
+
+`value`: List of enchantments that qualify formatted as `ENCHANT-LEVEL`, see [Enchantments](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html) for list of material names. Can be `any` to accept any enchantment.
+
+`amount`: The number of items to be enchanted.
+
 # H
 
 ## Harvest
@@ -245,6 +269,17 @@
 
 `amount`: The number of raids the player must finish
 
+## RideEntity
+```yaml
+    type: rideentity
+    value: HORSE
+    amount: 200
+```
+`type`: RideEntity
+
+`value`: List of entity types that can be ridden, see [EntityTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for list of entity types. Can be `any` to accept any statistic or be prefixed with `!` to not qualify those entity types but qualify all others
+
+`amount`: The amount of blocks that must be ridden.
 # S
 
 ## ShearSheep
@@ -270,6 +305,33 @@
 `value`: List of statistics separated with `,` that qualify for this advancement to be counted, see [Statistic](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Statistic.html) for list of stistic names. Can be `any` to accept any statistic or be prefixed with `!` to not qualify those statistics but qualify all others
 
 `amount`: The amount the statistic should be increased with
+
+## Smelting
+```yaml
+    type: smelting
+    value: IRON_INGOT,GOLD_INGOT
+    amount: 2
+```
+`type`: Smelting
+
+`value`: List of material types that should be the result of this smelting operation, see [Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for list of material names. Can be `any` to accept any statistic or be prefixed with `!` to not qualify those statistics but qualify all others
+
+`amount`: The number of things to be smelt to get these resulting items.
+
+# T
+
+## Taming
+```yaml
+    type: taming
+    value: WOLF
+    amount: 2
+```
+`type`: Taming
+
+`value`: List of animal types that should be tamed, see [EntityTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for list of Entity Types. Can be `any` to accept any statistic or be prefixed with `!` to not qualify those statistics but qualify all others
+
+`amount`: The number of animals to be tamed.
+
 
 # X
 
