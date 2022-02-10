@@ -181,7 +181,16 @@
 # H
 
 ## Harvest
-`TBD`
+```yaml
+    type: harvest
+    value: SWEET_BERRIES
+    amount: 10
+```
+`type`: Harvest (A 'harvest' is when a block drops an item (usually some sort of crop) and changes state, but is not broken in order to drop the item. [From spigot javadoc])
+
+`value`: List of item types separated with `,` that qualify for this advancement to be broken, see [ItemTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for list of item types names. Can be `any` to accept any block or be prefixed with `!` to not qualify those items but qualify all others.
+
+`amount`: The amount times such an item should be harvested.
 
 # J
 
