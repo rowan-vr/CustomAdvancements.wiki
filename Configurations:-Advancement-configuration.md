@@ -31,6 +31,7 @@ A configuration for an advancement consists of multiple sections and values, the
       minecraft-gui-frame: "CHALLENGE"
       minecraft-toast: true
       minecraft-chat-announce: true
+      minecraft-progress-type: "AUTO"
 ```
 
 ### Type
@@ -55,10 +56,10 @@ The display settings for this advancement in the GUIs.
 The display name of this advancement in the GUIs and commands.
 
 #### item
-The item this advancement should be displayed as, must be a value of the Spigot Materials enum, for all values see this [link](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
+The item this advancement should be displayed as must be a value of the Spigot Materials enum, for all values see this [link](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 
 #### description
-The description of this advancement, this will be shown in GUIs
+The description of this advancement, it will be shown in GUIs
 
 #### gui_location
 This is the location of this advancement in the advancements GUI, this can be set to a value formatted as `page:index` for example `1:12` (this will put this advancement on the first page on the 13th slot) or to auto to put it on the first free slot in the GUI.
@@ -74,9 +75,13 @@ This is the frame shown in the Minecraft advancement GUI, this can be one of the
 #### minecraft-toast _(Since v1.0)_
 This is a boolean to indicate whether to show a toast for this advancement, an example for such a toast is:
 
+
 ![](https://media.discordapp.net/attachments/545558263408885770/937082013247238185/342f.gif)
 
 #### minecraft-chat-announce _(Since v1.0)_
-This is a boolean to indicate whether to announce it in chat if this advancement is completed, this can be overwritten with the `announceAdvancements` gamerule. An example of such a announcement is:
+This is a boolean to indicate whether to announce it in chat if this advancement is completed, this can be overwritten with the `announceAdvancements` gamerule. An example of such an announcement is:
 
 ![](https://media.discordapp.net/attachments/545558263408885770/937070238435016795/unknown.png?width=960&height=32)
+
+#### minecraft-progress-type _(Since v1.1.2)_
+Can be either `AUTO` to let the plugin decide what's best, this matches for the entire advancement tree to keep it consistent, `PERCENTAGE` to show x/100 as a percentage, `COUNT` to show x/total as how many objectives done already (**WARNING!** This can take a long while to load when total is over 1000) or `NONE` to only indicate whether the advancement is completed or not
