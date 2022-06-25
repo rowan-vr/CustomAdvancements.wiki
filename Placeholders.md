@@ -1,4 +1,8 @@
 CustomAdvancements has PlaceholderAPI support, if you have PlaceholderAPI installed you can use the following placeholders in any plugin that supports PlaceholderAPI Placeholders.
+
+### Paths
+The paths of advancements are quite simple, namely `tree.advancement`.
+
 ```
 %customadvancements_available_advancements% - Displays the number of available advancements for the player
 %customadvancements_available_advancements_<tree>% - Displays the number of available advancements for a specific advancement tree
