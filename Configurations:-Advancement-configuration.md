@@ -24,6 +24,13 @@ A configuration for an advancement consists of multiple sections and values, the
     display:
       name: Example with requirements
       item: STONE
+      item-data:
+         damage: 12
+         flags: 
+            - HIDE_UNBREAKABLE
+         custommodeldata: 1
+         unbreakable: true
+         glowing: false
       description: Example advancement that has requirements
       gui_location: '1:0'
       guiLocation: auto
@@ -57,6 +64,9 @@ The display name of this advancement in the GUIs and commands.
 
 #### item
 The item this advancement should be displayed as must be a value of the Spigot Materials enum, for all values see this [link](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
+
+#### item-data _(since v1.1.4)_
+This is the extra data an item can have, `damage` is an integer for how much durability is left on the item, this is used often in older versions to give items a custom texture. `flags` is a string list of item flags, can be found on [Spigot API Docs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html). `unbreakable` makes an item unbreakable. `glowing` lets an item glow like it's enchanted. `custommodeldata` is an integer for custom model data, the modern way to give items a custom texture.
 
 #### description
 The description of this advancement, it will be shown in GUIs
