@@ -17,6 +17,13 @@ options:
   display_name: Example tree!
   description: '&eAn tree filled with examples.'
   item: OAK_SAPLING
+  item-data:
+     damage: 12
+     flags: 
+        - HIDE_UNBREAKABLE
+     custommodeldata: 1
+     unbreakable: true
+     glowing: false
   gui_location: auto
   minecraft-gui-display: true
   minecraft-gui-background: "block/gold_block"
@@ -35,6 +42,9 @@ This is the description displayed in the GUIs of this tree.
 
 #### item
 This is the item this tree is displayed as, you can fill in any item in the Spigot materials enum for your Minecraft version: [link](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+
+#### item-data _(since v1.1.4)_
+This is the extra data an item can have, `damage` is an integer for how much durability is left on the item, this is used often in older versions to give items a custom texture. `flags` is a string list of item flags, can be found on [Spigot API Docs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html). `unbreakable` makes an item unbreakable. `glowing` lets an item glow like it's enchanted. `custommodeldata` is an integer for custom model data, the modern way to give items a custom texture.
 
 #### gui_location
 This is the location of this tree in the trees GUI, this can be set to a value formatted as `page:index` for example `1:12` (this will put this tree on the first page on the 13th slot) or to `auto` to put it on the first free slot in the GUI.
