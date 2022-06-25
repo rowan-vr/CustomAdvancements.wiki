@@ -157,12 +157,12 @@
 ## ExecuteCommand
 ```yaml
     type: executecommand
-    value: coolcommand
+    value: "/coolcommand"
     amount: 1
 ```
 `type`: ExecuteCommand
 
-`value`: List of commands separated with `,` that qualify for this advancement to be executed by the player. Can be `any` to accept any entity or be prefixed with `!` to not qualify those commands but qualify all others
+`value`: List of commands separated with `,` that qualify for this advancement to be executed by the player. Can be `any` to accept any entity or be prefixed with `!` to not qualify those commands but to qualify all others. Make sure to include the / in the value!
 
 `amount`: The number of times the player must execute this command
 
