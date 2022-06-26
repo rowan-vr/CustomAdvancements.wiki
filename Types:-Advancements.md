@@ -289,6 +289,19 @@
 `value`: List of entity types that can be ridden, see [EntityTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for list of entity types. Can be `any` to accept any statistic or be prefixed with `!` to not qualify those entity types but qualify all others
 
 `amount`: The amount of blocks that must be ridden.
+
+## Region Stay _(Since v1.2.0)_
+```yaml
+    type: regionstay
+    value: home,house
+    amount: 60
+```
+`type`: RegionStay
+
+`value`: List of regions which qualify for this advancement separated by a comma
+
+`amount`: The amount of seconds which the player needs to stay in this region to complete this advancement
+
 # S
 
 ## ShearSheep
