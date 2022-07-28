@@ -4,7 +4,7 @@
 * [D](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#d)
 * [E](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#e)
 * [H](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#h)
-* [H](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#i)
+* [I](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#i)
 * [J](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#j)
 * [L](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#l)
 * [M](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#m)
