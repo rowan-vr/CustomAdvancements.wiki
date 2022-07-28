@@ -8,6 +8,7 @@
 * [J](https://github.com/rowan-vr/CustomAdvancements/wiki/Types:-Advancements#j)
 * [L](https://github.com/rowan-vr/CustomAdvancements/wiki/Types:-Advancements#l)
 * [M](https://github.com/rowan-vr/CustomAdvancements/wiki/Types:-Advancements#m)
+* [O](https://github.com/rowan-vr/CustomAdvancements/wiki/Types:-Advancements#o)
 * [P](https://github.com/rowan-vr/CustomAdvancements/wiki/Types:-Advancements#p)
 * [R](https://github.com/rowan-vr/CustomAdvancements/wiki/Types:-Advancements#r)
 * [S](https://github.com/rowan-vr/CustomAdvancements/wiki/Types:-Advancements#s)
@@ -263,6 +264,20 @@
 `value`: Either `gain` to count the money gained, `spend` to count the money lost, or `reach` to reach a specific amount.
 
 `amount`: The amount of money gained, spend, or reached
+
+# O
+
+## Obtain Item _(since v1.2.2)_
+```yaml
+    type: obtainitem
+    value: OAK_PLANKS,DARK_OAK_PLANKS,SPURCE_PLANKS
+    amount: 128
+```
+`type`: ObtainItem
+
+`value`: The items will be counted for the amount of items you need to obtain, in this example the player needs 128 planks in their inventory that are either OAK_PLANKS, DARK_OAK_PLANKS or SPURCE_PLANKS. This has to be a list of items separated with `,`. See [Materials](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for a list of item names. Can be `any` to accept any item or be prefixed with `!` to not qualify those items but qualify all others
+
+`amount`: The number of items the player needs to have in their inventory to complete this advancement
 
 # P
 
