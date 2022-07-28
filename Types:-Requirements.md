@@ -1,6 +1,6 @@
 # Index
-* [A](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Requirements#a)
-* [P](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Requirements#p)
+* [A](https://github.com/rowan-vr/CustomAdvancements/wiki/Types:-Requirements#a)
+* [P](https://github.com/rowan-vr/CustomAdvancements/wiki/Types:-Requirements#p)
 
 # A
 
