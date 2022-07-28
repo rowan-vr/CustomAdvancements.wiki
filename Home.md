@@ -16,6 +16,7 @@ As command you can use both `/ca <subcommand>` or `/customadvancements <subcomma
 |/ca checkprogress|/ca checkprogress \<tree\> \<advancement\> [player]| This will show the progression made in a specific advancement|customadvancements.command.checkprogress|
 |/ca gui|/ca gui|Opens the CustomAdvancements gui, alias is /advancements|customadvancements.gui|
 |/ca set|/ca set <active\|progress\|completed> \<tree\> \<advancement\> \<value\> [player]|Sets an attribute of an advancement for a player, progression, if the quest is active or completed|customadvancements.command.set|
+|/ca grantimpossible | /ca grantimpossible <player/uuid> <amount> <advancement_path> | Grants progress to an advancement of the 'impossible' type| customadvancements.command.grantimpossible|
 
 ### Permissions
 |Permission|Description|Default|
@@ -27,6 +28,7 @@ As command you can use both `/ca <subcommand>` or `/customadvancements <subcomma
 |customadvancements.command.checkprogress.others|Allows the player to do /ca checkprogress for other players|OP|
 |customadvancements.gui|Allows the player to view the GUI|everyone|
 |customadvancements.command.set|Allows the player to do /ca set|OP|
+|customadvancements.command.grantimpossible| Allowed the player to do /ca grantimpossible|OP|
 
 
 ## Plugin Directory
