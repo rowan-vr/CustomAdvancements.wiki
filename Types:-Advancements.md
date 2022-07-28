@@ -4,6 +4,7 @@
 * [D](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#d)
 * [E](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#e)
 * [H](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#h)
+* [H](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#i)
 * [J](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#j)
 * [L](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#l)
 * [M](https://github.com/TippieCodes/CustomAdvancements/wiki/Types:-Advancements#m)
@@ -191,6 +192,20 @@
 `value`: List of item types separated with `,` that qualify for this advancement to be broken, see [ItemTypes](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for list of item types names. Can be `any` to accept any block or be prefixed with `!` to not qualify those items but qualify all others.
 
 `amount`: The amount times such an item should be harvested.
+
+# I
+
+## Impossible _(since v1.2.2)_
+```yaml
+    type: impossible
+    value: 
+    amount: 100
+```
+`type`: Impossible
+
+`value`: Will be ignored
+
+`amount`: The total number of progress that must be granted to this advancement via /ca grantimpossible for the player
 
 # J
 
