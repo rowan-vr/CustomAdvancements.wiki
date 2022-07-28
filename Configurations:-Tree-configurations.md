@@ -26,7 +26,7 @@ options:
      glowing: false
   gui_location: auto
   minecraft-gui-display: true
-  minecraft-gui-background: "block/gold_block"
+  minecraft-gui-background: "textures/block/gold"
 ```
 #### auto_active
 This is a true/false value if all the advancements in this tree should be automatically activated once all requirements are met.
