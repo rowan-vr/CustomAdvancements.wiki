@@ -26,7 +26,7 @@ options:
      glowing: false
   gui_location: auto
   minecraft-gui-display: true
-  minecraft-gui-background: "textures/block/gold"
+  minecraft-gui-background: "textures/block/anvil.png"
 ```
 #### auto_active
 This is a true/false value if all the advancements in this tree should be automatically activated once all requirements are met.
@@ -53,7 +53,7 @@ This is the location of this tree in the trees GUI, this can be set to a value f
 This is a boolean to indicate whether to show this advancement tree in the Minecraft advancement GUI.
 
 #### minecraft-gui-background _(Since v1.0)_
-This is a string to set the background of the Minecraft advancement GUI, this is only used when minecraft-gui-display is true. This must be a texture reference to an existing texture (e.g. a block), valid values for this could be "textures/block/dirt", "textures/block/diamond_block" etc.
+This is a string to set the background of the Minecraft advancement GUI, this is only used when minecraft-gui-display is true. This must be a texture reference to an existing texture (e.g. a block), valid values for this could be "textures/block/dirt.png", "textures/block/diamond_block.png" etc.
 
 ### Advancements section
 Here you list all advancements belonging to this tree, this is how such a configuration looks like:
