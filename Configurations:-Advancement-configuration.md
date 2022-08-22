@@ -94,4 +94,4 @@ This is a boolean to indicate whether to announce it in chat if this advancement
 ![](https://media.discordapp.net/attachments/545558263408885770/937070238435016795/unknown.png?width=960&height=32)
 
 #### minecraft-progress-type _(Since v1.2.4)_
-Can be either `AUTO` to let the plugin decide what's best, `PERCENTAGE` to show x/100 as a percentage, `COUNT` to show x/total as how many objectives done already (**WARNING!** This can cause a 'PacketTooBig' error when big numbers) or `NONE` to only indicate whether the advancement is completed or not
+Can be either `AUTO` to let the plugin decide what's best, `PERCENTAGE` to show x/100 as a percentage, `COUNT` to show x/total as how many objectives done already (**WARNING!** This can cause a 'PacketTooBig' error when count is very big *(> 50000)*) or `NONE` to only indicate whether the advancement is completed or not
